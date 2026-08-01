@@ -27,3 +27,8 @@ RTL Design • Design Verification • FPGA • RISC-V • VLSI
 </h4>
 
 ------------------------------------------------------
+## 🧭 About Me
+
+I'm an Electronics & Communication Engineering undergraduate at Government College of Engineering, Erode, with a strong interest in VLSI Design, FPGA Development, RTL Design, and Computer Architecture.
+
+Currently building projects in Verilog, SystemVerilog, RISC-V, and Edge AI while continuously improving my skills through hackathons, research, and practical hardware design.
