@@ -22,16 +22,9 @@ RTL Design • Design Verification • FPGA • RISC-V • VLSI
 </p>
 
 ------------------------------------------------------
+<h3 align="center">
+"Bridging silicon and intelligence — from RTL to real-world deployment"
+</h3>
 
-"Designing efficient hardware for the future."
 
 ------------------------------------------------------
-
-📖 About Me
-🛠 Tech Stack
-🚀 Featured Projects
-🏆 Achievements
-📊 GitHub Stats
-🔥 Contribution Streak
-📈 Activity Graph
-📫 Contact
