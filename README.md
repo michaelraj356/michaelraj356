@@ -1,5 +1,4 @@
 <h1 align="center">⚡ Michael Raj</h1>
-<h1 align="center">⚡ Michael Raj</h1>
 
 <h3 align="center">
 ECE Undergraduate • Government College of Engineering, Erode
@@ -8,9 +7,6 @@ ECE Undergraduate • Government College of Engineering, Erode
 <h4 align="center">
 RTL Design • FPGA • RISC-V • VLSI • Edge AI
 </h4>
-🎓 B.E. Electronics & Communication Engineering
-📍 Government College of Engineering, Erode
-🚀 RTL Design | FPGA | RISC-V | VLSI | Edge AI
 
 ------------------------------------------------------
 
