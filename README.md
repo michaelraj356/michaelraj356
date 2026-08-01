@@ -1,4 +1,4 @@
-<h1 align="center">⚡ Michael Raj</h1>
+<h1 align="center">⚡ Michael Raj A</h1>
 
 <h3 align="center">
 ECE Undergraduate • Government College of Engineering, Erode
