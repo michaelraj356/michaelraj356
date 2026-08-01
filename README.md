@@ -22,9 +22,8 @@ RTL Design • Design Verification • FPGA • RISC-V • VLSI
 </p>
 
 ------------------------------------------------------
-<h3 align="center">
+<h4 align="center">
 "Bridging silicon and intelligence — from RTL to real-world deployment"
-</h3>
-
+</h4>
 
 ------------------------------------------------------
