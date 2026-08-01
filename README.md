@@ -7,9 +7,6 @@ ECE Undergraduate • Government College of Engineering, Erode
 <h4 align="center">
 RTL Design • Design Verification • FPGA • RISC-V • VLSI 
 </h4>
-
-------------------------------------------------------
-
 <p align="center">
   <a href="https://https://www.linkedin.com/in/michaelraj356/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
