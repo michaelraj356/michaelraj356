@@ -1,5 +1,4 @@
-👋 Hi, I'm Michael Raj
-
+<h1 align="center">⚡ Michael Raj</h1>
 🎓 B.E. Electronics & Communication Engineering
 📍 Government College of Engineering, Erode
 🚀 RTL Design | FPGA | RISC-V | VLSI | Edge AI
